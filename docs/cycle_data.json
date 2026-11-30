@@ -1,7 +1,7 @@
 <div id="sitenav" style="font-size:12px;margin:0 0 10px 0"><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><a href="/watchlist-viewer/mind.html" style="background:#a371f7;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🧠3人の思考</a><a href="/watchlist-viewer/proposals.html" style="background:#6e40c9;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">📝改善提案</a><a href="/watchlist-viewer/portfolio.html" style="background:#d4a017;color:#000;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">💼今日のPF</a><a href="/watchlist-viewer/volume/" style="background:#8f6bbf;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🐋AIテスタ</a><a href="/watchlist-viewer/kinouchi.html" style="background:#2ea0a0;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🌐AI木野内</a><a href="/watchlist-viewer/uchida.html" style="background:#1f6feb;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">💱AI内田</a><a href="/watchlist-viewer/katayama.html" style="background:#d29922;color:#000;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🏴AI片山</a></div></div>
 {
  "meta": {
-  "生成": "2026-11-27 09:31 JST",
+  "生成": "2026-11-30 09:34 JST",
   "対象月": "2026年10月",
   "仕様書": "半導体サイクル月次モニタリング仕様書 v1.1 (2026-08-19作成/2026-09-01改訂)",
   "このファイルの使い方": "値・出所・時点・注意書き・判断ルールを1つにまとめてある。数値を引用する前に必ず同じキーの caveat を読むこと。"
@@ -72,124 +72,124 @@
  "最新値": {
   "sox": {
    "label": "SOX指数",
-   "value": 8774.8603515625,
-   "yoy": 30.691463765216476,
+   "value": 9186.7099609375,
+   "yoy": 33.151145349776165,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance ^SOX",
-   "asof": "2026-11-25",
+   "asof": "2026-11-27",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "n225": {
    "label": "日経平均",
-   "value": 57664.80859375,
-   "yoy": 14.945465848588203,
+   "value": 59566.0,
+   "yoy": 18.530080176441487,
    "mom": null,
    "diff_pt": null,
    "unit": "円",
    "source": "yfinance ^N225",
-   "asof": "2026-11-27",
+   "asof": "2026-11-30",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "spx": {
    "label": "S&P500",
-   "value": 7182.77978515625,
-   "yoy": 6.161798754406056,
+   "value": 7297.490234375,
+   "yoy": 7.117395254161973,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance ^GSPC",
-   "asof": "2026-11-25",
+   "asof": "2026-11-27",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "us10": {
    "label": "米10年債利回り",
-   "value": 4.8480000495910645,
+   "value": 4.935999870300293,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.8460001945495605,
+   "diff_pt": 0.937999963760376,
    "unit": "%",
    "source": "yfinance ^TNX",
-   "asof": "2026-11-25",
+   "asof": "2026-11-27",
    "note": null,
    "caveat": "利回りは前年比%では意味を持たない。水準と前年差(pt)で見る。",
    "obtained": true
   },
   "us30": {
    "label": "米30年債利回り",
-   "value": 5.235000133514404,
+   "value": 5.324999809265137,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.5770001411437988,
+   "diff_pt": 0.680999755859375,
    "unit": "%",
    "source": "yfinance ^TYX",
-   "asof": "2026-11-25",
+   "asof": "2026-11-27",
    "note": null,
    "caveat": "同上。",
    "obtained": true
   },
   "gold": {
    "label": "金先物",
-   "value": 3598.199951171875,
-   "yoy": -13.612796925793024,
+   "value": 3714.800048828125,
+   "yoy": -12.693597168246395,
    "mom": null,
    "diff_pt": null,
    "unit": "ドル/oz",
    "source": "yfinance GC=F",
-   "asof": "2026-11-26",
+   "asof": "2026-11-29",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "dxy": {
    "label": "ドル指数",
-   "value": 103.7770004272461,
-   "yoy": 4.193777125619436,
+   "value": 104.072998046875,
+   "yoy": 4.638044444867195,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance DX-Y.NYB",
-   "asof": "2026-11-26",
+   "asof": "2026-11-29",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "jp10": {
    "label": "日本10年債利回り",
-   "value": 2.704,
+   "value": 2.709,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.8790000000000002,
+   "diff_pt": 0.9020000000000001,
    "unit": "%",
    "source": "財務省 国債金利情報",
-   "asof": "2026-11-26",
+   "asof": "2026-11-27",
    "note": null,
    "caveat": "同上。",
    "obtained": true
   },
   "us10_real": {
    "label": "米10年実質金利",
-   "value": 2.79,
+   "value": 2.73,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.98,
+   "diff_pt": 0.94,
    "unit": "%",
    "source": "FRED DFII10",
-   "asof": "2026-11-24",
+   "asof": "2026-11-25",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "spx_tpe": {
    "label": "S&P500 実績PER(参考・予想PERの代用ではない)",
-   "value": 22.801332,
+   "value": 23.171015,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
@@ -254,26 +254,26 @@
   },
   "iip_prod": {
    "label": "電子部品・デバイス工業 生産前年比",
-   "value": -0.89,
+   "value": 7.52,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "e-Stat 鉱工業指数 業種別原指数(2020=100)",
-   "asof": "2026-09",
+   "asof": "2026-10",
    "note": "数量ベース。価格は入っていない(禁止1)",
    "caveat": null,
    "obtained": true
   },
   "iip_bal": {
    "label": "出荷在庫バランス(電子部品・デバイス, 3ヶ月平均)",
-   "value": 7.0,
+   "value": 8.94,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "e-Stat 鉱工業指数(出荷前年比 − 在庫前年比)",
-   "asof": "2026-09",
+   "asof": "2026-10",
    "note": "数量ベース。**この系列に価格は入っていない**ので、価格主導の局面では業績の代理変数として機能しない(第6部)",
    "caveat": "数量ベース。価格が入っていないので、価格主導の局面では業績の代理変数として機能しない。",
    "obtained": true
@@ -293,143 +293,143 @@
   },
   "mem_qty": {
    "label": "生産動態統計 メモリ 生産数量",
-   "value": 62363.0,
-   "yoy": 14.779231774428059,
+   "value": 53748.0,
+   "yoy": -0.5679400610489327,
    "mom": null,
    "diff_pt": null,
    "unit": "千個",
    "source": "経済産業省 生産動態統計 時系列表",
-   "asof": "2026-09",
-   "note": "**数量ベース**。金額の増減を生産抑制と読まないこと。金額=数量×単価なので必ずこの行と突き合わせる(禁止1)。前年同月(2025-09)は 54,333千個 = 直近24ヶ月中8番目の高さ",
+   "asof": "2026-10",
+   "note": "**数量ベース**。金額の増減を生産抑制と読まないこと。金額=数量×単価なので必ずこの行と突き合わせる(禁止1)。前年同月(2025-10)は 54,055千個 = 直近24ヶ月中9番目の高さ",
    "caveat": "数量ベース。金額=数量×単価なので、金額の増減を生産抑制と読まない。前年比を見るときは前年同月の水準を必ず確認する(スパイク月がある)。",
    "obtained": true
   },
   "mem_price": {
    "label": "生産動態統計 メモリ 生産単価",
-   "value": 6830.251912191524,
-   "yoy": 379.2944117697759,
+   "value": 5233.850561881372,
+   "yoy": 340.51412575127307,
    "mom": null,
    "diff_pt": null,
    "unit": "円",
    "source": "同左 (生産金額÷生産数量)",
-   "asof": "2026-09",
+   "asof": "2026-10",
    "note": "単価の変化から需要を推論しない(禁止1)",
    "caveat": "生産金額÷生産数量。単価の変化から需要を推論しない。",
    "obtained": true
   },
   "mem_value": {
    "label": "生産動態統計 メモリ 生産金額",
-   "value": 425955.0,
-   "yoy": 450.1304437671127,
+   "value": 281309.0,
+   "yoy": 338.0122695565521,
    "mom": null,
    "diff_pt": null,
    "unit": "百万円",
    "source": "経済産業省 生産動態統計 時系列表",
-   "asof": "2026-09",
+   "asof": "2026-10",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "meti_forecast": {
    "label": "生産予測調査 電子部品・デバイス工業 企業回答(原数値・季調前月比)",
-   "value": 16.6,
+   "value": -1.7,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "経済産業省 製造工業生産予測指数",
-   "asof": "2026年10月調査",
-   "note": "翌月見込み -1.7%。**これが企業の回答そのもの**。他人が加工した値をこの行に入れない(禁止7)",
+   "asof": "2026年11月調査",
+   "note": "翌月見込み -6.3%。**これが企業の回答そのもの**。他人が加工した値をこの行に入れない(禁止7)",
    "caveat": "企業回答そのもの。他人が加工した値をこの値と入れ替えない。",
    "obtained": true
   },
   "meti_realized": {
    "label": "同 実現率(経産省)",
-   "value": 26.0,
+   "value": -22.3,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "同左 ※前月の予測に対する実績の乖離率。予測値ではない",
-   "asof": "2026年10月調査",
-   "note": "予測修正率 +34.2%。**実現率は『前月の予測がどれだけ外れたか』であって当月の予測ではない**。これを予測として扱うと企業回答 +16.6% が +26.0% にすり替わる",
+   "asof": "2026年11月調査",
+   "note": "予測修正率 -22.3%。**実現率は『前月の予測がどれだけ外れたか』であって当月の予測ではない**。これを予測として扱うと企業回答 -1.7% が -22.3% にすり替わる",
    "caveat": "実現率は『前月の予測が実績からどれだけ外れたか』であって、当月の予測ではない。予測として扱うと企業回答とすり替わる。",
    "obtained": true
   },
   "meti_actual": {
    "label": "同 電子部品・デバイス工業 前月実績(季調前月比)",
-   "value": 24.8,
+   "value": -9.4,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "同左 列7 ※実績。仕様書v1.1 ステップ4の答え合わせに使う",
-   "asof": "2026年10月調査",
+   "asof": "2026年11月調査",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "meti_forecast_next": {
    "label": "生産予測調査 電子部品・デバイス工業 翌月見込み(企業回答・季調前月比)",
-   "value": -1.7,
+   "value": -6.3,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "経済産業省 製造工業生産予測指数 列9 ※期間キーは見込みの対象月",
-   "asof": "2026年10月調査",
+   "asof": "2026年11月調査",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "meti_mach_forecast": {
    "label": "生産予測調査 生産用機械工業 企業回答(原数値・季調前月比)",
-   "value": 15.5,
+   "value": 15.2,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "経済産業省 製造工業生産予測指数",
-   "asof": "2026年10月調査",
-   "note": "翌月見込み -5.7%。**これが企業の回答そのもの**。他人が加工した値をこの行に入れない(禁止7)",
+   "asof": "2026年11月調査",
+   "note": "翌月見込み -0.6%。**これが企業の回答そのもの**。他人が加工した値をこの行に入れない(禁止7)",
    "caveat": null,
    "obtained": true
   },
   "meti_mach_realized": {
    "label": "同 実現率(経産省)",
-   "value": 11.1,
+   "value": -14.8,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "同左 ※前月の予測に対する実績の乖離率。予測値ではない",
-   "asof": "2026年10月調査",
-   "note": "予測修正率 +13.7%。**実現率は『前月の予測がどれだけ外れたか』であって当月の予測ではない**。これを予測として扱うと企業回答 +15.5% が +11.1% にすり替わる",
+   "asof": "2026年11月調査",
+   "note": "予測修正率 +4.2%。**実現率は『前月の予測がどれだけ外れたか』であって当月の予測ではない**。これを予測として扱うと企業回答 +15.2% が -14.8% にすり替わる",
    "caveat": null,
    "obtained": true
   },
   "meti_mach_actual": {
    "label": "同 生産用機械工業 前月実績(季調前月比)",
-   "value": 18.2,
+   "value": -1.5,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "同左 列7 ※実績。仕様書v1.1 ステップ4の答え合わせに使う",
-   "asof": "2026年10月調査",
+   "asof": "2026年11月調査",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "meti_mach_forecast_next": {
    "label": "生産予測調査 生産用機械工業 翌月見込み(企業回答・季調前月比)",
-   "value": -5.7,
+   "value": -0.6,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "経済産業省 製造工業生産予測指数 列9 ※期間キーは見込みの対象月",
-   "asof": "2026年10月調査",
+   "asof": "2026年11月調査",
    "note": null,
    "caveat": null,
    "obtained": true
@@ -719,6 +719,13 @@
     "sales_qty": 63096.0,
     "sales_val": 414144.0,
     "inv_qty": 33100.0
+   },
+   "202610": {
+    "qty": 53748.0,
+    "val": 281309.0,
+    "sales_qty": 53906.0,
+    "sales_val": 275951.0,
+    "inv_qty": 33280.0
    }
   },
   "メモリ価格_固定取引": {
@@ -1002,7 +1009,8 @@
     "202606": -0.38,
     "202607": -0.352,
     "202608": -2.775,
-    "202609": -0.889
+    "202609": -0.646,
+    "202610": 7.515
    },
    "ship": {
     "200901": -53.491,
@@ -1217,7 +1225,8 @@
     "202606": 8.898,
     "202607": 3.457,
     "202608": 1.592,
-    "202609": 0.835
+    "202609": 1.003,
+    "202610": 3.812
    },
    "inv": {
     "200901": 30.022,
@@ -1432,7 +1441,8 @@
     "202606": 1.644,
     "202607": -3.248,
     "202608": -5.769,
-    "202609": -6.096
+    "202609": -6.226,
+    "202610": -8.434
    }
   },
   "機械受注_電子計算機等_前年比": {
@@ -6309,6 +6319,14 @@
     "nand_512": 14.238,
     "nand_256": 18.142,
     "nand_128": 9.967
+   },
+   "2026-11-30": {
+    "ddr5_16": 60.333,
+    "ddr4_16": 76.625,
+    "ddr4_8": 42.714,
+    "nand_512": 13.786,
+    "nand_256": 18.142,
+    "nand_128": 9.967
    }
   }
  },
@@ -6336,22 +6354,22 @@
    },
    "sox": {
     "label": "SOX指数",
-    "値": 30.691463765216476,
+    "値": 33.151145349776165,
     "方向": "下"
    },
    "n225": {
     "label": "日経平均",
-    "値": 14.945465848588203,
+    "値": 18.530080176441487,
     "方向": "下"
    },
    "iip_prod": {
     "label": "電子部品・デバイス工業 生産前年比",
-    "値": -0.89,
-    "方向": "横ばい"
+    "値": 7.52,
+    "方向": "上"
    },
    "iip_bal": {
     "label": "出荷在庫バランス(電子部品・デバイス, 3ヶ月平均)",
-    "値": 7.0,
+    "値": 8.94,
     "方向": "横ばい"
    },
    "machinery": {
@@ -6424,7 +6442,7 @@
    "no": 8,
    "title": "業績指標だけで株価判断をしない",
    "status": "OK",
-   "detail": "バリュエーション側を併記: 米30年 5.24% (+0.58pt), 米10年 4.85% (+0.85pt), 日10年 2.70% (+0.88pt), S&P500実績PER 22.8倍。**予想PERは追っていない**ので、割高さが過去比でどの水準かは測れない(FactSetのForward 12M P/Eが要る)。実績PERは代用にならない"
+   "detail": "バリュエーション側を併記: 米30年 5.32% (+0.68pt), 米10年 4.94% (+0.94pt), 日10年 2.71% (+0.90pt), S&P500実績PER 23.2倍。**予想PERは追っていない**ので、割高さが過去比でどの水準かは測れない(FactSetのForward 12M P/Eが要る)。実績PERは代用にならない"
   },
   {
    "no": 9,
@@ -6492,8 +6510,8 @@
   }
  ],
  "乖離ログ": {
-  "内容": "出荷在庫バランス 7.0 に対し 日経平均前年比 +14.9%",
-  "大きさ": "日経平均前年比 − 出荷在庫バランス = +38.2pt。2016年11月以降の119ヶ月中 11番目の大きさ",
+  "内容": "出荷在庫バランス 8.94 に対し 日経平均前年比 +18.5%",
+  "大きさ": "日経平均前年比 − 出荷在庫バランス = +18.4pt。2016年12月以降の119ヶ月中 42番目の大きさ",
   "理由": null,
   "予測力への帰結": null
  }
