@@ -1,7 +1,7 @@
 <div id="sitenav" style="font-size:12px;margin:0 0 10px 0"><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><a href="/watchlist-viewer/mind.html" style="background:#a371f7;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🧠3人の思考</a><a href="/watchlist-viewer/proposals.html" style="background:#6e40c9;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">📝改善提案</a><a href="/watchlist-viewer/portfolio.html" style="background:#d4a017;color:#000;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">💼今日のPF</a><a href="/watchlist-viewer/volume/" style="background:#8f6bbf;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🐋AIテスタ</a><a href="/watchlist-viewer/kinouchi.html" style="background:#2ea0a0;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🌐AI木野内</a><a href="/watchlist-viewer/uchida.html" style="background:#1f6feb;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">💱AI内田</a><a href="/watchlist-viewer/katayama.html" style="background:#d29922;color:#000;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🏴AI片山</a></div></div>
 {
  "meta": {
-  "生成": "2026-12-08 09:32 JST",
+  "生成": "2026-12-09 09:32 JST",
   "対象月": "2026年11月",
   "仕様書": "半導体サイクル月次モニタリング仕様書 v1.1 (2026-08-19作成/2026-09-01改訂)",
   "このファイルの使い方": "値・出所・時点・注意書き・判断ルールを1つにまとめてある。数値を引用する前に必ず同じキーの caveat を読むこと。"
@@ -72,39 +72,39 @@
  "最新値": {
   "sox": {
    "label": "SOX指数",
-   "value": 8991.845703125,
-   "yoy": 23.26309961182964,
+   "value": 8933.8232421875,
+   "yoy": 21.132969347909423,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance ^SOX",
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "n225": {
    "label": "日経平均",
-   "value": 59944.73046875,
-   "yoy": 17.473220346871642,
+   "value": 59623.359375,
+   "yoy": 18.08506613727039,
    "mom": null,
    "diff_pt": null,
    "unit": "円",
    "source": "yfinance ^N225",
-   "asof": "2026-12-04",
+   "asof": "2026-12-07",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "spx": {
    "label": "S&P500",
-   "value": 7222.5400390625,
-   "yoy": 5.125467829006891,
+   "value": 7257.080078125,
+   "yoy": 5.9967826900853005,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance ^GSPC",
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "note": null,
    "caveat": null,
    "obtained": true
@@ -114,82 +114,82 @@
    "value": 5.004000186920166,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.8650002479553223,
+   "diff_pt": 0.8320002555847168,
    "unit": "%",
    "source": "yfinance ^TNX",
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "note": null,
    "caveat": "利回りは前年比%では意味を持たない。水準と前年差(pt)で見る。",
    "obtained": true
   },
   "us30": {
    "label": "米30年債利回り",
-   "value": 5.366000175476074,
+   "value": 5.366999626159668,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.574000358581543,
+   "diff_pt": 0.550999641418457,
    "unit": "%",
    "source": "yfinance ^TYX",
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "note": null,
    "caveat": "同上。",
    "obtained": true
   },
   "gold": {
    "label": "金先物",
-   "value": 3808.800048828125,
-   "yoy": -10.233324326464178,
+   "value": 3788.10009765625,
+   "yoy": -10.185648048993679,
    "mom": null,
    "diff_pt": null,
    "unit": "ドル/oz",
    "source": "yfinance GC=F",
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "dxy": {
    "label": "ドル指数",
-   "value": 104.67500305175781,
-   "yoy": 5.743009708730384,
+   "value": 104.75299835205078,
+   "yoy": 5.715008803562438,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance DX-Y.NYB",
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "jp10": {
    "label": "日本10年債利回り",
-   "value": 2.771,
+   "value": 2.72,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.8199999999999998,
+   "diff_pt": 0.7540000000000002,
    "unit": "%",
    "source": "財務省 国債金利情報",
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "note": null,
    "caveat": "同上。",
    "obtained": true
   },
   "us10_real": {
    "label": "米10年実質金利",
-   "value": 2.9,
+   "value": 2.89,
    "yoy": null,
    "mom": null,
-   "diff_pt": 1.0499999999999998,
+   "diff_pt": 1.0100000000000002,
    "unit": "%",
    "source": "FRED DFII10",
-   "asof": "2026-12-04",
+   "asof": "2026-12-07",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "spx_tpe": {
    "label": "S&P500 実績PER(参考・予想PERの代用ではない)",
-   "value": 21.87636,
+   "value": 21.974041,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
@@ -215,29 +215,29 @@
   },
   "quanta": {
    "label": "広達",
-   "value": null,
-   "yoy": null,
-   "mom": null,
+   "value": 370243708.0,
+   "yoy": 91.88,
+   "mom": 4.81,
    "diff_pt": null,
    "unit": "千台湾ドル",
-   "source": "",
-   "asof": "",
-   "note": "表に行が見つからない",
+   "source": "公開資訊觀測站 月次営業収入",
+   "asof": "2026-11",
+   "note": null,
    "caveat": null,
-   "obtained": false
+   "obtained": true
   },
   "wistron": {
    "label": "緯創",
-   "value": null,
-   "yoy": null,
-   "mom": null,
+   "value": 560866508.0,
+   "yoy": 99.86,
+   "mom": 39.3,
    "diff_pt": null,
    "unit": "千台湾ドル",
-   "source": "",
-   "asof": "",
-   "note": "表に行が見つからない",
+   "source": "公開資訊觀測站 月次営業収入",
+   "asof": "2026-11",
+   "note": null,
    "caveat": null,
-   "obtained": false
+   "obtained": true
   },
   "honhai": {
    "label": "鴻海",
@@ -436,16 +436,16 @@
   },
   "tw_orders": {
    "label": "台湾 輸出受注 前年比",
-   "value": null,
-   "yoy": null,
-   "mom": null,
+   "value": 1238.2,
+   "yoy": 78.3,
+   "mom": 8.4,
    "diff_pt": null,
-   "unit": "%",
+   "unit": "億米ドル",
    "source": "台湾経済部 統計處 新聞稿",
-   "asof": "",
-   "note": "取得失敗: 月次発表の一覧が読めない",
+   "asof": "2026-10",
+   "note": null,
    "caveat": "金額ベース・受注(先行)・全産業。半導体単体ではない。新聞稿から取るため履歴は直近10ヶ月ぶんしか積み増せない。",
-   "obtained": false
+   "obtained": true
   },
   "kr_semi": {
    "label": "韓国 半導体輸出金額 前年比",
@@ -1729,7 +1729,8 @@
    "202511": 39.5,
    "202510": 25.1,
    "202608": 71.4,
-   "202609": 62.4
+   "202609": 62.4,
+   "202610": 78.3
   },
   "台湾_電子製品受注_百万米ドル": {
    "198401": 300,
@@ -6418,6 +6419,14 @@
     "nand_512": 12.659,
     "nand_256": 16.646,
     "nand_128": 9.967
+   },
+   "2026-12-09": {
+    "ddr5_16": 56.5,
+    "ddr4_16": 73.0,
+    "ddr4_8": 40.804,
+    "nand_512": 12.659,
+    "nand_256": 16.646,
+    "nand_128": 9.967
    }
   }
  },
@@ -6430,13 +6439,13 @@
    },
    "quanta": {
     "label": "広達",
-    "値": null,
-    "方向": "不明"
+    "値": 91.88,
+    "方向": "下"
    },
    "wistron": {
     "label": "緯創",
-    "値": null,
-    "方向": "不明"
+    "値": 99.86,
+    "方向": "下"
    },
    "honhai": {
     "label": "鴻海",
@@ -6445,12 +6454,12 @@
    },
    "sox": {
     "label": "SOX指数",
-    "値": 23.26309961182964,
+    "値": 21.132969347909423,
     "方向": "下"
    },
    "n225": {
     "label": "日経平均",
-    "値": 17.473220346871642,
+    "値": 18.08506613727039,
     "方向": "下"
    },
    "iip_prod": {
@@ -6470,8 +6479,8 @@
    },
    "tw_orders": {
     "label": "台湾 輸出受注 前年比",
-    "値": null,
-    "方向": "不明"
+    "値": 78.3,
+    "方向": "上"
    },
    "kr_semi": {
     "label": "韓国 半導体輸出金額 前年比",
@@ -6482,6 +6491,14 @@
   "ステップ2": {
    "数量系": "横ばい",
    "金額系ごとの判定": [
+    {
+     "key": "tw_orders",
+     "label": "台湾 輸出受注 前年比",
+     "yoy": 78.3,
+     "val_dir": "上",
+     "verdict": "価格主導",
+     "why": "数量→・金額↑ — 業績を動かしているのは価格"
+    },
     {
      "key": "kr_semi",
      "label": "韓国 半導体輸出金額 前年比",
@@ -6506,7 +6523,7 @@
    "no": 2,
    "title": "前月比を主指標にしない",
    "status": "確認済",
-   "detail": "前月比マイナス: 鴻海。ただし前年比プラス: 鴻海。**四半期末プルインの反動を減収と読まない**"
+   "detail": "前月比マイナス: 鴻海。ただし前年比プラス: 広達, 緯創, 鴻海。**四半期末プルインの反動を減収と読まない**"
   },
   {
    "no": 3,
@@ -6536,19 +6553,19 @@
    "no": 7,
    "title": "他人の作成したチャートは注釈まで読む / 加工値をデータ扱いしない",
    "status": "OK",
-   "detail": "未取得の4系列を推定で埋めていない。未取得のまま出している"
+   "detail": "未取得の1系列を推定で埋めていない。未取得のまま出している"
   },
   {
    "no": 8,
    "title": "業績指標だけで株価判断をしない",
    "status": "OK",
-   "detail": "バリュエーション側を併記: 米30年 5.37% (+0.57pt), 米10年 5.00% (+0.87pt), 日10年 2.77% (+0.82pt), S&P500実績PER 21.9倍。**予想PERは追っていない**ので、割高さが過去比でどの水準かは測れない(FactSetのForward 12M P/Eが要る)。実績PERは代用にならない"
+   "detail": "バリュエーション側を併記: 米30年 5.37% (+0.55pt), 米10年 5.00% (+0.83pt), 日10年 2.72% (+0.75pt), S&P500実績PER 22.0倍。**予想PERは追っていない**ので、割高さが過去比でどの水準かは測れない(FactSetのForward 12M P/Eが要る)。実績PERは代用にならない"
   },
   {
    "no": 9,
    "title": "ベース効果を需要の変化と混同しない",
    "status": "要注意",
-   "detail": "前年比が高水準: 鴻海 +49.3%。**需要が全く落ちなくてもベース効果だけで機械的に鈍化する**。前年同月の絶対水準を確認すること"
+   "detail": "前年比が高水準: 広達 +91.9%, 緯創 +99.9%, 鴻海 +49.3%。**需要が全く落ちなくてもベース効果だけで機械的に鈍化する**。前年同月の絶対水準を確認すること"
   },
   {
    "no": 10,
@@ -6610,7 +6627,7 @@
   }
  ],
  "乖離ログ": {
-  "内容": "出荷在庫バランス 8.94 に対し 日経平均前年比 +17.5%",
+  "内容": "出荷在庫バランス 8.94 に対し 日経平均前年比 +18.1%",
   "大きさ": "日経平均前年比 − 出荷在庫バランス = +18.4pt。2016年12月以降の119ヶ月中 42番目の大きさ",
   "理由": null,
   "予測力への帰結": null
