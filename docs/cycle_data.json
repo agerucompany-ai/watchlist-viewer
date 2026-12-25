@@ -1,7 +1,7 @@
 <div id="sitenav" style="font-size:12px;margin:0 0 10px 0"><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><a href="/watchlist-viewer/mind.html" style="background:#a371f7;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🧠3人の思考</a><a href="/watchlist-viewer/proposals.html" style="background:#6e40c9;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">📝改善提案</a><a href="/watchlist-viewer/portfolio.html" style="background:#d4a017;color:#000;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">💼今日のPF</a><a href="/watchlist-viewer/volume/" style="background:#8f6bbf;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🐋AIテスタ</a><a href="/watchlist-viewer/kinouchi.html" style="background:#2ea0a0;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🌐AI木野内</a><a href="/watchlist-viewer/uchida.html" style="background:#1f6feb;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">💱AI内田</a><a href="/watchlist-viewer/katayama.html" style="background:#d29922;color:#000;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🏴AI片山</a></div></div>
 {
  "meta": {
-  "生成": "2026-12-24 09:32 JST",
+  "生成": "2026-12-25 09:32 JST",
   "対象月": "2026年11月",
   "仕様書": "半導体サイクル月次モニタリング仕様書 v1.1 (2026-08-19作成/2026-09-01改訂)",
   "このファイルの使い方": "値・出所・時点・注意書き・判断ルールを1つにまとめてある。数値を引用する前に必ず同じキーの caveat を読むこと。"
@@ -72,39 +72,39 @@
  "最新値": {
   "sox": {
    "label": "SOX指数",
-   "value": 9831.2646484375,
-   "yoy": 36.83916569445922,
+   "value": 9743.2529296875,
+   "yoy": 35.24087145999031,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance ^SOX",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "n225": {
    "label": "日経平均",
-   "value": 61438.76171875,
-   "yoy": 24.10063212066802,
+   "value": 60196.62890625,
+   "yoy": 19.407261677887156,
    "mom": null,
    "diff_pt": null,
    "unit": "円",
    "source": "yfinance ^N225",
-   "asof": "2026-12-21",
+   "asof": "2026-12-23",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "spx": {
    "label": "S&P500",
-   "value": 7378.43994140625,
-   "yoy": 6.782404381238405,
+   "value": 7430.93017578125,
+   "yoy": 7.1967222560404,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance ^GSPC",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "note": null,
    "caveat": null,
    "obtained": true
@@ -114,49 +114,49 @@
    "value": 5.0279998779296875,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.8589997291564941,
+   "diff_pt": 0.8919997215270996,
    "unit": "%",
    "source": "yfinance ^TNX",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "note": null,
    "caveat": "利回りは前年比%では意味を持たない。水準と前年差(pt)で見る。",
    "obtained": true
   },
   "us30": {
    "label": "米30年債利回り",
-   "value": 5.425999641418457,
+   "value": 5.432000160217285,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.5949997901916504,
+   "diff_pt": 0.634000301361084,
    "unit": "%",
    "source": "yfinance ^TYX",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "note": null,
    "caveat": "同上。",
    "obtained": true
   },
   "gold": {
    "label": "金先物",
-   "value": 3633.10009765625,
-   "yoy": -19.36658143753236,
+   "value": 3646.699951171875,
+   "yoy": -19.012611944781753,
    "mom": null,
    "diff_pt": null,
    "unit": "ドル/oz",
    "source": "yfinance GC=F",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "dxy": {
    "label": "ドル指数",
-   "value": 106.35199737548828,
-   "yoy": 8.588926612611235,
+   "value": 106.06400299072266,
+   "yoy": 8.250662744253724,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance DX-Y.NYB",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "note": null,
    "caveat": null,
    "obtained": true
@@ -166,10 +166,10 @@
    "value": 2.774,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.7349999999999999,
+   "diff_pt": 0.73,
    "unit": "%",
    "source": "財務省 国債金利情報",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "note": null,
    "caveat": "同上。",
    "obtained": true
@@ -189,7 +189,7 @@
   },
   "spx_tpe": {
    "label": "S&P500 実績PER(参考・予想PERの代用ではない)",
-   "value": 22.279825,
+   "value": 22.45547,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
@@ -4753,6 +4753,11 @@
     "spe": 544155229.0,
     "parts": 929565354.0,
     "dc": 2208191846.0
+   },
+   "202611": {
+    "spe": 492558610.0,
+    "parts": 849001008.0,
+    "dc": 2009745386.0
    }
   },
   "スポット価格_日次": {
@@ -6519,6 +6524,14 @@
     "nand_512": 9.375,
     "nand_256": 11.571,
     "nand_128": 9.967
+   },
+   "2026-12-25": {
+    "ddr5_16": 49.167,
+    "ddr4_16": 64.875,
+    "ddr4_8": 38.1,
+    "nand_512": 9.375,
+    "nand_256": 11.571,
+    "nand_128": 9.967
    }
   }
  },
@@ -6546,12 +6559,12 @@
    },
    "sox": {
     "label": "SOX指数",
-    "値": 36.83916569445922,
+    "値": 35.24087145999031,
     "方向": "下"
    },
    "n225": {
     "label": "日経平均",
-    "値": 24.10063212066802,
+    "値": 19.407261677887156,
     "方向": "下"
    },
    "iip_prod": {
@@ -6651,7 +6664,7 @@
    "no": 8,
    "title": "業績指標だけで株価判断をしない",
    "status": "OK",
-   "detail": "バリュエーション側を併記: 米30年 5.43% (+0.59pt), 米10年 5.03% (+0.86pt), 日10年 2.77% (+0.73pt), S&P500実績PER 22.3倍。**予想PERは追っていない**ので、割高さが過去比でどの水準かは測れない(FactSetのForward 12M P/Eが要る)。実績PERは代用にならない"
+   "detail": "バリュエーション側を併記: 米30年 5.43% (+0.63pt), 米10年 5.03% (+0.89pt), 日10年 2.77% (+0.73pt), S&P500実績PER 22.5倍。**予想PERは追っていない**ので、割高さが過去比でどの水準かは測れない(FactSetのForward 12M P/Eが要る)。実績PERは代用にならない"
   },
   {
    "no": 9,
@@ -6719,7 +6732,7 @@
   }
  ],
  "乖離ログ": {
-  "内容": "出荷在庫バランス 8.94 に対し 日経平均前年比 +24.1%",
+  "内容": "出荷在庫バランス 8.94 に対し 日経平均前年比 +19.4%",
   "大きさ": "日経平均前年比 − 出荷在庫バランス = +18.4pt。2016年12月以降の119ヶ月中 42番目の大きさ",
   "理由": null,
   "予測力への帰結": null
