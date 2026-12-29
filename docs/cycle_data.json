@@ -1,7 +1,7 @@
 <div id="sitenav" style="font-size:12px;margin:0 0 10px 0"><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><a href="/watchlist-viewer/mind.html" style="background:#a371f7;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🧠3人の思考</a><a href="/watchlist-viewer/proposals.html" style="background:#6e40c9;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">📝改善提案</a><a href="/watchlist-viewer/portfolio.html" style="background:#d4a017;color:#000;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">💼今日のPF</a><a href="/watchlist-viewer/volume/" style="background:#8f6bbf;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🐋AIテスタ</a><a href="/watchlist-viewer/kinouchi.html" style="background:#2ea0a0;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🌐AI木野内</a><a href="/watchlist-viewer/uchida.html" style="background:#1f6feb;color:#fff;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">💱AI内田</a><a href="/watchlist-viewer/katayama.html" style="background:#d29922;color:#000;padding:3px 10px;border-radius:10px;text-decoration:none;font-weight:700;">🏴AI片山</a></div></div>
 {
  "meta": {
-  "生成": "2026-12-28 09:31 JST",
+  "生成": "2026-12-29 09:31 JST",
   "対象月": "2026年11月",
   "仕様書": "半導体サイクル月次モニタリング仕様書 v1.1 (2026-08-19作成/2026-09-01改訂)",
   "このファイルの使い方": "値・出所・時点・注意書き・判断ルールを1つにまとめてある。数値を引用する前に必ず同じキーの caveat を読むこと。"
@@ -72,13 +72,13 @@
  "最新値": {
   "sox": {
    "label": "SOX指数",
-   "value": 9743.25,
-   "yoy": 35.24083079456845,
+   "value": 9825.07421875,
+   "yoy": 36.31471650057749,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance ^SOX",
-   "asof": "2026-12-24",
+   "asof": "2026-12-28",
    "note": null,
    "caveat": null,
    "obtained": true
@@ -98,65 +98,65 @@
   },
   "spx": {
    "label": "S&P500",
-   "value": 7430.93017578125,
-   "yoy": 7.1967222560404,
+   "value": 7418.97021484375,
+   "yoy": 7.056775059702236,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance ^GSPC",
-   "asof": "2026-12-24",
+   "asof": "2026-12-28",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "us10": {
    "label": "米10年債利回り",
-   "value": 5.0279998779296875,
+   "value": 5.0360002517700195,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.8919997215270996,
+   "diff_pt": 0.9000000953674316,
    "unit": "%",
    "source": "yfinance ^TNX",
-   "asof": "2026-12-24",
+   "asof": "2026-12-28",
    "note": null,
    "caveat": "利回りは前年比%では意味を持たない。水準と前年差(pt)で見る。",
    "obtained": true
   },
   "us30": {
    "label": "米30年債利回り",
-   "value": 5.432000160217285,
+   "value": 5.438000202178955,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.634000301361084,
+   "diff_pt": 0.6180000305175781,
    "unit": "%",
    "source": "yfinance ^TYX",
-   "asof": "2026-12-24",
+   "asof": "2026-12-28",
    "note": null,
    "caveat": "同上。",
    "obtained": true
   },
   "gold": {
    "label": "金先物",
-   "value": 3637.60009765625,
-   "yoy": -20.100161627125047,
+   "value": 3618.199951171875,
+   "yoy": -20.52628558987466,
    "mom": null,
    "diff_pt": null,
    "unit": "ドル/oz",
    "source": "yfinance GC=F",
-   "asof": "2026-12-27",
+   "asof": "2026-12-28",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "dxy": {
    "label": "ドル指数",
-   "value": 106.0719985961914,
-   "yoy": 8.214652345322815,
+   "value": 106.4219970703125,
+   "yoy": 8.571720786567095,
    "mom": null,
    "diff_pt": null,
    "unit": "",
    "source": "yfinance DX-Y.NYB",
-   "asof": "2026-12-27",
+   "asof": "2026-12-28",
    "note": null,
    "caveat": null,
    "obtained": true
@@ -176,20 +176,20 @@
   },
   "us10_real": {
    "label": "米10年実質金利",
-   "value": 2.86,
+   "value": 2.87,
    "yoy": null,
    "mom": null,
-   "diff_pt": 0.9199999999999999,
+   "diff_pt": 0.9600000000000002,
    "unit": "%",
    "source": "FRED DFII10",
-   "asof": "2026-12-22",
+   "asof": "2026-12-24",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "spx_tpe": {
    "label": "S&P500 実績PER(参考・予想PERの代用ではない)",
-   "value": 22.45547,
+   "value": 22.405416,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
@@ -332,120 +332,120 @@
   },
   "meti_forecast": {
    "label": "生産予測調査 電子部品・デバイス工業 企業回答(原数値・季調前月比)",
-   "value": -1.7,
+   "value": -5.4,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "経済産業省 製造工業生産予測指数",
-   "asof": "2026年11月調査",
-   "note": "翌月見込み -6.3%。**これが企業の回答そのもの**。他人が加工した値をこの行に入れない(禁止7)",
+   "asof": "2026年12月調査",
+   "note": "翌月見込み +17.0%。**これが企業の回答そのもの**。他人が加工した値をこの行に入れない(禁止7)",
    "caveat": "企業回答そのもの。他人が加工した値をこの値と入れ替えない。",
    "obtained": true
   },
   "meti_realized": {
    "label": "同 実現率(経産省)",
-   "value": -22.3,
+   "value": 2.5,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "同左 ※前月の予測に対する実績の乖離率。予測値ではない",
-   "asof": "2026年11月調査",
-   "note": "予測修正率 -22.3%。**実現率は『前月の予測がどれだけ外れたか』であって当月の予測ではない**。これを予測として扱うと企業回答 -1.7% が -22.3% にすり替わる",
+   "asof": "2026年12月調査",
+   "note": "予測修正率 +3.4%。**実現率は『前月の予測がどれだけ外れたか』であって当月の予測ではない**。これを予測として扱うと企業回答 -5.4% が +2.5% にすり替わる",
    "caveat": "実現率は『前月の予測が実績からどれだけ外れたか』であって、当月の予測ではない。予測として扱うと企業回答とすり替わる。",
    "obtained": true
   },
   "meti_actual": {
    "label": "同 電子部品・デバイス工業 前月実績(季調前月比)",
-   "value": -9.4,
+   "value": 0.7,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "同左 列7 ※実績。仕様書v1.1 ステップ4の答え合わせに使う",
-   "asof": "2026年11月調査",
+   "asof": "2026年12月調査",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "meti_forecast_next": {
    "label": "生産予測調査 電子部品・デバイス工業 翌月見込み(企業回答・季調前月比)",
-   "value": -6.3,
+   "value": 17.0,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "経済産業省 製造工業生産予測指数 列9 ※期間キーは見込みの対象月",
-   "asof": "2026年11月調査",
+   "asof": "2026年12月調査",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "meti_mach_forecast": {
    "label": "生産予測調査 生産用機械工業 企業回答(原数値・季調前月比)",
-   "value": 15.2,
+   "value": 3.5,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "経済産業省 製造工業生産予測指数",
-   "asof": "2026年11月調査",
-   "note": "翌月見込み -0.6%。**これが企業の回答そのもの**。他人が加工した値をこの行に入れない(禁止7)",
+   "asof": "2026年12月調査",
+   "note": "翌月見込み +25.0%。**これが企業の回答そのもの**。他人が加工した値をこの行に入れない(禁止7)",
    "caveat": null,
    "obtained": true
   },
   "meti_mach_realized": {
    "label": "同 実現率(経産省)",
-   "value": -14.8,
+   "value": -7.7,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "同左 ※前月の予測に対する実績の乖離率。予測値ではない",
-   "asof": "2026年11月調査",
-   "note": "予測修正率 +4.2%。**実現率は『前月の予測がどれだけ外れたか』であって当月の予測ではない**。これを予測として扱うと企業回答 +15.2% が -14.8% にすり替わる",
+   "asof": "2026年12月調査",
+   "note": "予測修正率 -3.9%。**実現率は『前月の予測がどれだけ外れたか』であって当月の予測ではない**。これを予測として扱うと企業回答 +3.5% が -7.7% にすり替わる",
    "caveat": null,
    "obtained": true
   },
   "meti_mach_actual": {
    "label": "同 生産用機械工業 前月実績(季調前月比)",
-   "value": -1.5,
+   "value": 6.4,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "同左 列7 ※実績。仕様書v1.1 ステップ4の答え合わせに使う",
-   "asof": "2026年11月調査",
+   "asof": "2026年12月調査",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "meti_mach_forecast_next": {
    "label": "生産予測調査 生産用機械工業 翌月見込み(企業回答・季調前月比)",
-   "value": -0.6,
+   "value": 25.0,
    "yoy": null,
    "mom": null,
    "diff_pt": null,
    "unit": "%",
    "source": "経済産業省 製造工業生産予測指数 列9 ※期間キーは見込みの対象月",
-   "asof": "2026年11月調査",
+   "asof": "2026年12月調査",
    "note": null,
    "caveat": null,
    "obtained": true
   },
   "tw_orders": {
    "label": "台湾 輸出受注 前年比",
-   "value": null,
-   "yoy": null,
-   "mom": null,
+   "value": 1309.8,
+   "yoy": 79.4,
+   "mom": 5.8,
    "diff_pt": null,
-   "unit": "%",
+   "unit": "億米ドル",
    "source": "台湾経済部 統計處 新聞稿",
-   "asof": "",
-   "note": "取得失敗: 月次発表の一覧が読めない",
+   "asof": "2026-11",
+   "note": null,
    "caveat": "金額ベース・受注(先行)・全産業。半導体単体ではない。新聞稿から取るため履歴は直近10ヶ月ぶんしか積み増せない。",
-   "obtained": false
+   "obtained": true
   },
   "kr_semi": {
    "label": "韓国 半導体輸出金額 前年比",
@@ -6540,6 +6540,14 @@
     "nand_512": 9.236,
     "nand_256": 10.893,
     "nand_128": 9.967
+   },
+   "2026-12-29": {
+    "ddr5_16": 49.167,
+    "ddr4_16": 64.5,
+    "ddr4_8": 38.1,
+    "nand_512": 9.236,
+    "nand_256": 10.893,
+    "nand_128": 9.967
    }
   }
  },
@@ -6567,7 +6575,7 @@
    },
    "sox": {
     "label": "SOX指数",
-    "値": 35.24083079456845,
+    "値": 36.31471650057749,
     "方向": "下"
    },
    "n225": {
@@ -6592,8 +6600,8 @@
    },
    "tw_orders": {
     "label": "台湾 輸出受注 前年比",
-    "値": null,
-    "方向": "不明"
+    "値": 79.4,
+    "方向": "横ばい"
    },
    "kr_semi": {
     "label": "韓国 半導体輸出金額 前年比",
@@ -6605,6 +6613,14 @@
    "数量系": "横ばい",
    "金額系ごとの判定": [
     {
+     "key": "tw_orders",
+     "label": "台湾 輸出受注 前年比",
+     "yoy": 79.4,
+     "val_dir": "横ばい",
+     "verdict": "該当なし",
+     "why": "数量横ばい・金額横ばい"
+    },
+    {
      "key": "kr_semi",
      "label": "韓国 半導体輸出金額 前年比",
      "yoy": 264.9,
@@ -6613,8 +6629,8 @@
      "why": "数量→・金額↑ — 業績を動かしているのは価格"
     }
    ],
-   "一致しているか": true,
-   "注記": "数量→・金額↑ — 業績を動かしているのは価格"
+   "一致しているか": false,
+   "注記": "**金額系の2本が違う絵を出している。どちらか片方を選ばない**。台湾は受注(先行・全産業)、韓国は半導体輸出(実績・品目特化)で見ているものが違う。前年比の鈍化はベース効果でも起こるため(禁止9)、割れている月は前年同月の絶対水準を必ず確認する"
   }
  },
  "禁止事項チェック": [
@@ -6658,13 +6674,13 @@
    "no": 7,
    "title": "他人の作成したチャートは注釈まで読む / 加工値をデータ扱いしない",
    "status": "OK",
-   "detail": "未取得の1系列を推定で埋めていない。未取得のまま出している"
+   "detail": "未取得の0系列を推定で埋めていない。未取得のまま出している"
   },
   {
    "no": 8,
    "title": "業績指標だけで株価判断をしない",
    "status": "OK",
-   "detail": "バリュエーション側を併記: 米30年 5.43% (+0.63pt), 米10年 5.03% (+0.89pt), 日10年 2.77% (+0.72pt), S&P500実績PER 22.5倍。**予想PERは追っていない**ので、割高さが過去比でどの水準かは測れない(FactSetのForward 12M P/Eが要る)。実績PERは代用にならない"
+   "detail": "バリュエーション側を併記: 米30年 5.44% (+0.62pt), 米10年 5.04% (+0.90pt), 日10年 2.77% (+0.72pt), S&P500実績PER 22.4倍。**予想PERは追っていない**ので、割高さが過去比でどの水準かは測れない(FactSetのForward 12M P/Eが要る)。実績PERは代用にならない"
   },
   {
    "no": 9,
